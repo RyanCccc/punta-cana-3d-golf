@@ -1,158 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-15T05:32:46Z",
+  "generatedAt": "2026-12-18T18:07:49Z",
   "courses": [
-    {
-      "slug": "la-cana",
-      "name": "La Cana Golf Club",
-      "shortName": "La Cana",
-      "location": "Puntacana Resort & Club, DR",
-      "designer": "P.B. Dye (2001; Hacienda 2012)",
-      "holeCount": 27,
-      "par": 108,
-      "elevationMode": "stylized",
-      "nines": [
-        {
-          "id": "tortuga",
-          "name": "Tortuga",
-          "par": 36,
-          "holes": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "id": "arrecife",
-          "name": "Arrecife",
-          "par": 36,
-          "holes": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
-          ]
-        },
-        {
-          "id": "hacienda",
-          "name": "Hacienda",
-          "par": 36,
-          "holes": [
-            19,
-            20,
-            21,
-            22,
-            23,
-            24,
-            25,
-            26,
-            27
-          ]
-        }
-      ],
-      "dataPath": "courses/la-cana/course.json"
-    },
-    {
-      "slug": "iberostar-bavaro",
-      "name": "Iberostar B\u00e1varo Golf Club",
-      "shortName": "Iberostar B\u00e1varo",
-      "location": "Punta Cana, DR",
-      "designer": "P.B. Dye (2009)",
-      "holeCount": 18,
-      "par": 72,
-      "elevationMode": "stylized",
-      "nines": [
-        {
-          "id": "front",
-          "name": "Front 9",
-          "par": 36,
-          "holes": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "id": "back",
-          "name": "Back 9",
-          "par": 36,
-          "holes": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
-          ]
-        }
-      ],
-      "dataPath": "courses/iberostar-bavaro/course.json"
-    },
-    {
-      "slug": "barcelo-lakes",
-      "name": "The Lakes Barcel\u00f3",
-      "shortName": "Barcel\u00f3 Lakes",
-      "location": "Punta Cana, DR",
-      "designer": "P.B. Dye (2010 redesign; orig. J.M. Gordillo 1991)",
-      "holeCount": 18,
-      "par": 72,
-      "elevationMode": "stylized",
-      "nines": [
-        {
-          "id": "front",
-          "name": "Front 9",
-          "par": 36,
-          "holes": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ]
-        },
-        {
-          "id": "back",
-          "name": "Back 9",
-          "par": 36,
-          "holes": [
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
-          ]
-        }
-      ],
-      "dataPath": "courses/barcelo-lakes/course.json"
-    },
     {
       "slug": "cocotal",
       "name": "Cocotal Golf & Country Club",
@@ -212,7 +61,208 @@
           ]
         }
       ],
-      "dataPath": "courses/cocotal/course.json"
+      "dataPath": "courses/cocotal/course.json",
+      "teeTime": "Sun, Dec 20 \u00b7 1:00 PM"
+    },
+    {
+      "slug": "barcelo-lakes",
+      "name": "The Lakes Barcel\u00f3",
+      "shortName": "Barcel\u00f3 Lakes",
+      "location": "Punta Cana, DR",
+      "designer": "P.B. Dye (2010 redesign; orig. J.M. Gordillo 1991)",
+      "holeCount": 18,
+      "par": 72,
+      "elevationMode": "stylized",
+      "nines": [
+        {
+          "id": "front",
+          "name": "Front 9",
+          "par": 36,
+          "holes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "back",
+          "name": "Back 9",
+          "par": 36,
+          "holes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "dataPath": "courses/barcelo-lakes/course.json",
+      "teeTime": "Mon, Dec 21 \u00b7 10:20 AM"
+    },
+    {
+      "slug": "punta-blanca",
+      "name": "Punta Blanca Golf Club",
+      "shortName": "Punta Blanca",
+      "location": "B\u00e1varo, Punta Cana, DR",
+      "designer": "Nick Price (2007)",
+      "holeCount": 18,
+      "par": 72,
+      "elevationMode": "stylized",
+      "nines": [
+        {
+          "id": "front",
+          "name": "Front 9",
+          "par": 36,
+          "holes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "back",
+          "name": "Back 9",
+          "par": 36,
+          "holes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "dataPath": "courses/punta-blanca/course.json",
+      "teeTime": "Wed, Dec 23 \u00b7 12:30 PM"
+    },
+    {
+      "slug": "la-cana",
+      "name": "La Cana Golf Club",
+      "shortName": "La Cana",
+      "location": "Puntacana Resort & Club, DR",
+      "designer": "P.B. Dye (2001; Hacienda 2012)",
+      "holeCount": 27,
+      "par": 108,
+      "elevationMode": "stylized",
+      "nines": [
+        {
+          "id": "tortuga",
+          "name": "Tortuga",
+          "par": 36,
+          "holes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "arrecife",
+          "name": "Arrecife",
+          "par": 36,
+          "holes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "id": "hacienda",
+          "name": "Hacienda",
+          "par": 36,
+          "holes": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "dataPath": "courses/la-cana/course.json",
+      "teeTime": "Thu, Dec 24 \u00b7 8:20 AM"
+    },
+    {
+      "slug": "iberostar-bavaro",
+      "name": "Iberostar B\u00e1varo Golf Club",
+      "shortName": "Iberostar B\u00e1varo",
+      "location": "Punta Cana, DR",
+      "designer": "P.B. Dye (2009)",
+      "holeCount": 18,
+      "par": 72,
+      "elevationMode": "stylized",
+      "nines": [
+        {
+          "id": "front",
+          "name": "Front 9",
+          "par": 36,
+          "holes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "id": "back",
+          "name": "Back 9",
+          "par": 36,
+          "holes": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "dataPath": "courses/iberostar-bavaro/course.json",
+      "teeTime": "Fri, Dec 25 \u00b7 8:00 AM"
     }
   ]
 }
